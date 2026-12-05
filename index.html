@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marie-Louise Parfums · Boutique de parfums</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ee;--card:#fffdf9;--ink:#2a1a1c;--mut:#7d6b66;--line:#eadfce;--wine:#6b1f35;--gold:#b8893b;--wa:#25d366;--serif:'Playfair Display',Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#171112;--card:#211819;--ink:#f6ede4;--mut:#b5a399;--line:#3a2b2c;--wine:#e08aa4;--gold:#e0b25e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;padding-bottom:92px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:20px;text-align:center">Active JavaScript pour voir les parfums.</p></noscript>
+<style>
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:8}
+.logo{font-family:var(--serif);font-weight:700;font-size:18px;color:var(--wine);line-height:1.1}
+.logo small{display:block;font:500 10px/1.2 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.navwa{display:flex;align-items:center;gap:6px;text-decoration:none;color:#06361a;background:var(--wa);padding:8px 12px;border-radius:999px;font-weight:600;font-size:13px}
+.navwa svg{width:16px;height:16px}
+</style>
+<div class="nav">
+  <div class="logo">Marie-Louise<small>Parfums</small></div>
+  <a class="navwa" id="navwa" href="#" target="_blank" rel="noopener">Écrire</a>
+</div>
+
+<style>
+.hero{position:relative;padding:34px 20px 30px;text-align:center;background:linear-gradient(160deg,#4a1226 0%,#6b1f35 55%,#8a3550 100%);color:#fbf3e6;overflow:hidden}
+.hero .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#e6c27a;margin:0 0 10px}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:32px;line-height:1.15;margin:0 0 10px}
+.hero p{margin:0 auto 18px;max-width:300px;font-size:15px;color:#f0dfd2}
+.hero a.cta{display:inline-block;background:#e6c27a;color:#3b2a08;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px}
+.hero .orn{position:absolute;opacity:.12;pointer-events:none}
+.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 16px 4px;text-align:center}
+.perk{font-size:12px;color:var(--mut);line-height:1.3}
+.perk b{display:block;color:var(--wine);font-weight:600;font-size:13px;margin-bottom:2px}
+</style>
+<section class="hero">
+  <svg class="orn" style="right:-20px;top:-10px" width="140" height="180" viewBox="0 0 80 100" aria-hidden="true"><rect x="22" y="35" width="40" height="58" rx="8" fill="#fff"/><rect x="34" y="12" width="16" height="23" rx="3" fill="#fff"/></svg>
+  <svg class="orn" style="left:-24px;bottom:-20px" width="120" height="120" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="48" r="28" fill="#fff"/><rect x="33" y="10" width="14" height="14" fill="#fff"/></svg>
+  <p class="eyebrow">Parfums pour tous</p>
+  <h1>Trouve le parfum qui te ressemble</h1>
+  <p>Femme, homme ou mixte : une sélection de parfums, commande simple sur WhatsApp.</p>
+  <a class="cta" href="#catalogue">Voir les parfums</a>
+</section>
+<div class="perks">
+  <div class="perk"><b>Pour tous</b>Femme, homme, mixte</div>
+  <div class="perk"><b>3 formats</b>30, 50 et 100 ml</div>
+  <div class="perk"><b>Commande facile</b>Directement sur WhatsApp</div>
+</div>
+
+<style>
+#catalogue{scroll-margin-top:64px}
+.sec{padding:18px 16px 4px}
+.sec h2{font-family:var(--serif);font-size:24px;margin:0 0 2px;font-weight:700}
+.sec p{margin:0;color:var(--mut);font-size:14px}
+.chips{display:flex;gap:8px;padding:12px 16px 4px;overflow-x:auto}
+.chips button{flex:0 0 auto;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:500 14px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+@media (prefers-color-scheme:dark){.chips button[aria-pressed=true]{color:#2a0f18}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 16px 6px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.pimg{height:130px;display:flex;align-items:center;justify-content:center;position:relative}
+.pimg svg{height:104px;width:auto}
+.badge{position:absolute;top:8px;left:8px;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.85);color:#4a1226}
+.pb{padding:10px 10px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pn{font-family:var(--serif);font-weight:700;font-size:15px;line-height:1.2}
+.pnote{font-size:12px;color:var(--mut);line-height:1.3;min-height:31px}
+.sizes{display:flex;gap:4px}
+.sizes button{flex:1;padding:6px 0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;font:500 12px Inter,sans-serif;cursor:pointer}
+.sizes button[aria-pressed=true]{border-color:var(--gold);background:var(--gold);color:#2b1c05}
+.price{font-weight:600;color:var(--wine);font-size:16px}
+.add{width:100%;padding:10px;border:0;border-radius:10px;background:var(--wine);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;margin-top:auto}
+@media (prefers-color-scheme:dark){.add{color:#2a0f18}}
+.add:active{transform:scale(.98)}
+</style>
+<section class="sec" id="catalogue"><h2>Nos parfums</h2><p>Choisis ton format, ajoute au panier, commande.</p></section>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+
+<style>
+.order{margin:14px 16px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.order h2{font-family:var(--serif);font-size:20px;margin:0 0 10px}
+.ln{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.ln span{flex:1;min-width:0}
+.ln button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
+.empty{color:var(--mut);font-size:14px}
+.fld{display:block;margin-top:12px;font-size:13px;color:var(--mut)}
+.fld input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px Inter,sans-serif}
+.err{color:#c0392b;font-size:13px;margin-top:8px;min-height:18px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;display:none;align-items:center;gap:12px;z-index:9}
+.bar.on{display:flex}
+.bar .tot{flex:1;font-size:13px;color:var(--mut)}
+.bar .tot b{display:block;color:var(--ink);font-size:17px}
+.wa{background:var(--wa);color:#06361a;font-weight:700;text-decoration:none;padding:12px 16px;border-radius:12px;font-size:15px}
+footer{text-align:center;padding:10px 16px 24px;color:var(--mut);font-size:13px}
+footer b{font-family:var(--serif);color:var(--wine)}
+</style>
+<section class="order">
+  <h2>Mon panier</h2>
+  <div id="ln"><div class="empty">Ton panier est vide. Ajoute un parfum pour commencer.</div></div>
+  <label class="fld">Ton nom<input id="nm" autocomplete="name" placeholder="Ex : Aïcha Koné"></label>
+  <label class="fld">Ton quartier ou adresse de livraison<input id="ad" placeholder="Ex : Abobo, derrière le marché"></label>
+  <div class="err" id="er" role="alert"></div>
+</section>
+<footer><b>Marie-Louise Parfums</b><br>Commande et conseils sur WhatsApp : 07 17 56 11 47</footer>
+
+<div class="bar" id="bar"><div class="tot"><span id="cn">0 article</span><b id="ct">0 F</b></div><a class="wa" id="go" href="#" target="_blank" rel="noopener">Commander sur WhatsApp</a></div>
+
+<script>
+var NUM="2250717561147";
+var SH=[
+ function(l,c,g){return '<rect x="22" y="34" width="36" height="56" rx="7" fill="'+l+'" stroke="'+g+'" stroke-width="1.5"/><rect x="31" y="18" width="18" height="16" fill="'+g+'"/><rect x="28" y="6" width="24" height="14" rx="3" fill="'+c+'"/><rect x="28" y="52" width="24" height="18" rx="2" fill="#fff" opacity=".55"/><rect x="26" y="38" width="4" height="46" rx="2" fill="#fff" opacity=".3"/>'},
+ function(l,c,g){return '<circle cx="40" cy="64" r="27" fill="'+l+'" stroke="'+g+'" stroke-width="1.5"/><rect x="34" y="24" width="12" height="14" fill="'+g+'"/><rect x="29" y="8" width="22" height="18" rx="4" fill="'+c+'"/><circle cx="40" cy="66" r="11" fill="#fff" opacity=".55"/><ellipse cx="28" cy="56" rx="3" ry="9" fill="#fff" opacity=".3"/>'},
+ function(l,c,g){return '<rect x="26" y="30" width="28" height="62" rx="11" fill="'+l+'" stroke="'+g+'" stroke-width="1.5"/><rect x="35" y="14" width="10" height="16" fill="'+g+'"/><rect x="31" y="3" width="18" height="13" rx="3" fill="'+c+'"/><rect x="31" y="56" width="18" height="16" rx="2" fill="#fff" opacity=".55"/><rect x="30" y="38" width="3" height="46" rx="1.500" fill="#fff" opacity=".3"/>'}
+];
+// Pour modifier : change les lignes ci-dessous. t = type (F, H ou M), p = prix [30 ml, 50 ml, 100 ml]
+var P=[
+ {n:"Rose impériale",t:"F",note:"Rose, pivoine, musc blanc",p:[3000,6000,10000],s:0,l:"#f4b6c8",c:"#b8893b",bg:"#fbe6ee",b:"Nouveau"},
+ {n:"Jasmin blanc",t:"F",note:"Jasmin, fleur d'oranger, vanille",p:[3500,6500,11000],s:1,l:"#f3e7c9",c:"#6b1f35",bg:"#f7efe0"},
+ {n:"Vanille soleil",t:"F",note:"Vanille, caramel, ambre doux",p:[2500,5000,9000],s:2,l:"#f2c48a",c:"#4a1226",bg:"#faeedb",b:"Best-seller"},
+ {n:"Bois noir",t:"H",note:"Cèdre, poivre noir, vétiver",p:[3500,7000,12000],s:0,l:"#4b5563",c:"#b8893b",bg:"#e6e9ee",b:"Best-seller"},
+ {n:"Fraîcheur océane",t:"H",note:"Agrumes, menthe, notes marines",p:[2500,5000,9000],s:2,l:"#7fc1e8",c:"#26435c",bg:"#e3f1fa"},
+ {n:"Cuir et tabac",t:"H",note:"Cuir, tabac, épices chaudes",p:[4000,7500,13000],s:1,l:"#8b5a2b",c:"#2a1a1c",bg:"#f1e6d8"},
+ {n:"Oud royal",t:"M",note:"Oud, safran, bois précieux",p:[5000,9000,15000],s:0,l:"#3a1f2e",c:"#e6c27a",bg:"#eadfe6",b:"Luxe"},
+ {n:"Nuit d'ambre",t:"M",note:"Ambre, encens, patchouli",p:[4000,7500,13000],s:2,l:"#b4651f",c:"#2a1a1c",bg:"#f6e4d2"},
+ {n:"Fleur d'oranger",t:"M",note:"Néroli, citron, musc léger",p:[2000,4500,8000],s:1,l:"#f6d98f",c:"#6b1f35",bg:"#fbf1d6"}
+];
+var SZ=["30 ml","50 ml","100 ml"],LAB={T:"Tous",F:"Femme",H:"Homme",M:"Mixte"};
+var TL={F:"Femme",H:"Homme",M:"Mixte"};
+var f="T",cart=[],ref=mk();
+var fm=function(n){return n.toLocaleString("fr-FR").replace(/ | /g," ")+" F"};
+function mk(){var d=new Date();return "ML-"+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)+"-"+Math.floor(1000+Math.random()*9000)}
+function $(i){return document.getElementById(i)}
+function bottle(p){return '<svg viewBox="0 0 80 100" role="img" aria-label="Flacon '+p.n+'">'+SH[p.s](p.l,p.c,p.c)+'</svg>'}
+
+$("navwa").href="https://wa.me/"+NUM+"?text="+encodeURIComponent("Bonjour Marie-Louise, j'ai une question sur vos parfums.");
+
+var ch=$("chips");
+["T","F","H","M"].forEach(function(k){
+  var b=document.createElement("button");b.textContent=LAB[k];b.setAttribute("aria-pressed",k==="T");
+  b.onclick=function(){f=k;ch.querySelectorAll("button").forEach(function(y){y.setAttribute("aria-pressed",y===b)});draw()};
+  ch.appendChild(b);
+});
+
+function draw(){
+  var g=$("grid");g.innerHTML="";
+  P.forEach(function(p,i){
+    if(f!=="T"&&p.t!==f)return;
+    var sel=1,d=document.createElement("div");d.className="pc";
+    d.innerHTML='<div class="pimg" style="background:'+p.bg+'">'+(p.b?'<span class="badge">'+p.b+'</span>':'')+bottle(p)+'</div><div class="pb"><div class="pn">'+p.n+'</div><div class="pnote">'+TL[p.t]+' · '+p.note+'</div><div class="sizes"></div><div class="price"></div><button class="add">Ajouter</button></div>';
+    var sw=d.querySelector(".sizes"),pr=d.querySelector(".price");
+    function show(){pr.textContent=fm(p.p[sel]);sw.querySelectorAll("button").forEach(function(b,j){b.setAttribute("aria-pressed",j===sel)})}
+    SZ.forEach(function(z,j){var b=document.createElement("button");b.textContent=z.replace(" ml","");b.setAttribute("aria-label",z);b.onclick=function(){sel=j;show()};sw.appendChild(b)});
+    show();
+    d.querySelector(".add").onclick=function(){
+      var k=null;cart.forEach(function(l){if(l.i===i&&l.s===sel)k=l});
+      if(k)k.q++;else cart.push({i:i,s:sel,q:1});
+      upd();
+    };
+    g.appendChild(d);
+  });
+}
+
+function upd(){
+  var t=0,n=0,m=[],h="";
+  cart.forEach(function(l,j){
+    var p=P[l.i],u=p.p[l.s],s=u*l.q;t+=s;n+=l.q;
+    m.push(l.q+" x "+p.n+" "+SZ[l.s]+" = "+fm(s));
+    h+='<div class="ln"><span>'+p.n+" · "+SZ[l.s]+" · "+fm(u)+'</span><button data-j="'+j+'" data-d="-1" aria-label="Moins">−</button><b>'+l.q+'</b><button data-j="'+j+'" data-d="1" aria-label="Plus">+</button></div>';
+  });
+  var ln=$("ln");
+  ln.innerHTML=h||'<div class="empty">Ton panier est vide. Ajoute un parfum pour commencer.</div>';
+  ln.querySelectorAll("button").forEach(function(b){
+    b.onclick=function(){var l=cart[+b.dataset.j];l.q+=+b.dataset.d;if(l.q<=0)cart.splice(+b.dataset.j,1);upd()};
+  });
+  $("cn").textContent=n+(n>1?" articles":" article");
+  $("ct").textContent=fm(t);
+  var msg="Bonjour Marie-Louise, je voudrais commander (commande N° "+ref+") :\n"+m.join("\n")+"\nTotal : "+fm(t)+"\nNom : "+$("nm").value.trim()+"\nQuartier / adresse : "+$("ad").value.trim();
+  $("go").href="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+  $("bar").classList.toggle("on",n>0);
+}
+$("nm").oninput=function(){$("er").textContent="";upd()};
+$("ad").oninput=function(){$("er").textContent="";upd()};
+$("go").onclick=function(e){
+  if(!$("nm").value.trim()||!$("ad").value.trim()){
+    e.preventDefault();
+    $("er").textContent="Écris ton nom et ton quartier avant de commander.";
+    $("nm").scrollIntoView({behavior:"smooth",block:"center"});
+    return;
+  }
+  setTimeout(function(){ref=mk();cart=[];upd()},800);
+};
+draw();upd();
+</script>
+</body>
+</html>
